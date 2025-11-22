@@ -1,0 +1,130 @@
+/* ======= Estilo da Página de Login com Logotipo ======= */
+
+/* Corpo */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #00bfa6, #006d77);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Container principal */
+.login-container {
+    background: #ffffff;
+    padding: 50px 40px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    width: 360px;
+    text-align: center;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Animação de entrada */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Logotipo e título */
+.logo img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    margin-bottom: 10px;
+}
+
+.logo h1 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #006d77;
+    margin-bottom: 25px;
+}
+
+.logo h1 span {
+    color: #00bfa6;
+}
+
+/* Título */
+h2 {
+    color: #006d77;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+/* Campos de texto arredondados */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border: none;
+    border-radius: 50px;
+    background: #f4f4f4;
+    box-shadow: inset 3px 3px 6px rgba(0,0,0,0.1),
+                inset -3px -3px 6px rgba(255,255,255,0.7);
+    font-size: 15px;
+    text-align: center;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    background: #fff;
+    box-shadow: 0 0 0 2px #00bfa6, inset 2px 2px 5px rgba(0,0,0,0.1);
+    outline: none;
+}
+
+/* Botão com gradiente */
+input[type="submit"] {
+    width: 100%;
+    background: linear-gradient(135deg, #00bfa6, #008c72);
+    color: #fff;
+    border: none;
+    padding: 14px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 15px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    transition: all 0.3s;
+}
+
+input[type="submit"]:hover {
+    background: linear-gradient(135deg, #009d83, #007963);
+    transform: translateY(-2px);
+}
+
+/* Link "Esqueceu a senha?" */
+a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #00796b;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Mensagens de erro */
+p.error {
+    color: #e63946;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* Responsividade */
+@media (max-width: 400px) {
+    .login-container {
+        width: 85%;
+        padding: 30px;
+    }
+}
